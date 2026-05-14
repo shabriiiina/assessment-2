@@ -1,0 +1,49 @@
+html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>To-Do List & Task Manager</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="projects.html">Projects</a>
+    <a href="expense.html">Expense Tracker</a>
+    <a href="todo.html">To-Do List</a>
+</nav>
+
+<div class="container">
+
+    <form id="todoForm">
+        <input type="text" id="taskInput" placeholder="Masukkan tugas" required>
+
+        <button type="submit">Tambah Tugas</button>
+    </form>
+
+    <select id="filter">
+        <option value="all">Semua</option>
+        <option value="completed">Selesai</option>
+        <option value="pending">Belum Selesai</option>
+    </select>
+
+    <div id="todoList"></div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Portfolio Website</p>
+</footer>
+
+<script src="js/todo.js"></script>
+
+</body>
+</html>

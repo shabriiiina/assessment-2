@@ -1,0 +1,47 @@
+html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Expense Tracker</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="projects.html">Projects</a>
+    <a href="expense.html">Expense Tracker</a>
+    <a href="todo.html">To-Do List</a>
+</nav>
+
+<div class="container">
+
+    <form id="expenseForm">
+        <input type="text" id="title" placeholder="Nama Pengeluaran" required>
+
+        <input type="number" id="amount" placeholder="Jumlah Pengeluaran" required>
+
+        <button type="submit">Tambah Pengeluaran</button>
+    </form>
+
+    <h2>Total: Rp <span id="total">0</span></h2>
+
+    <div id="expenseList"></div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Portfolio Website</p>
+</footer>
+
+<script src="js/expense.js"></script>
+
+</body>
+</html>
